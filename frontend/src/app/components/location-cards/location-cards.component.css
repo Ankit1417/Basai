@@ -1,0 +1,32 @@
+.locations {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.locations h2 {
+  margin-bottom: 20px;
+}
+
+/* Container */
+.location-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* Card */
+.location-card {
+  padding: 20px 30px;
+  background: #ecf0f1;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.location-card:hover {
+  background: #1abc9c;
+  color: white;
+  transform: scale(1.05);
+}

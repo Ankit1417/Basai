@@ -1,0 +1,40 @@
+.card {
+  width: 250px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Image */
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+/* Content */
+.card-body {
+  padding: 10px;
+}
+
+.card-body h3 {
+  margin: 0;
+  color: #1abc9c;
+}
+
+.card-body p {
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+.card-body span {
+  font-size: 12px;
+  color: gray;
+}

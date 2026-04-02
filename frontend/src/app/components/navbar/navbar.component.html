@@ -1,0 +1,36 @@
+<nav class="navbar">
+  <div class="nav-container">
+
+    <!-- Logo -->
+    <div class="logo" routerLink="/">
+      🏠 Basai
+    </div>
+
+    <!-- Hamburger -->
+    <div class="menu-toggle" (click)="toggleMenu()">
+      ☰
+    </div>
+
+    <!-- Links -->
+    <ul class="nav-links" [class.active]="isMenuOpen">
+      <li><a routerLink="/" (click)="closeMenu()">Home</a></li>
+      <li><a routerLink="/listings" (click)="closeMenu()">Listings</a></li>
+      <li><a routerLink="/add-listing" (click)="closeMenu()">Add Room</a></li>
+
+      <!-- Mobile Auth -->
+      <li class="mobile-auth">
+        <a routerLink="/login" (click)="closeMenu()">Login</a>
+      </li>
+      <li class="mobile-auth">
+        <a routerLink="/signup" (click)="closeMenu()">Sign Up</a>
+      </li>
+    </ul>
+
+    <!-- Desktop Auth -->
+    <div class="auth-buttons">
+      <a routerLink="/login" class="login">Login</a>
+      <a routerLink="/signup" class="signup">Sign Up</a>
+    </div>
+
+  </div>
+</nav>
